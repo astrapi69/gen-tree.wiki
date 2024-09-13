@@ -71,3 +71,16 @@ boolean isRoot = rootNode.isRoot();
 * `isChild` checks if `childNode1` is a child of `rootNode`.
 * `hasParent` checks if `childNode1` has a parent.
 * `isRoot` checks if `rootNode` is the root of the tree.
+
+## Example: Moving a Node
+
+You can move a node to a new parent using the `move()` method:
+
+```java
+
+childNode1.move(childNode2);
+```
+
+**Explanation**:
+
+* `childNode1` is moved to be a child of `childNode2`.
