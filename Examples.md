@@ -28,7 +28,7 @@ for (BaseTreeNode<String, Long> node : allNodes) {
 ```
 **Explanation**:
 
-* The traverse() method returns a collection of all nodes in the tree, which is then iterated to print the values of each node.
+* The `traverse()` method returns a collection of all nodes in the tree, which is then iterated to print the values of each node.
 
 
 ## Example: Finding Nodes by Value
@@ -44,3 +44,30 @@ matchingNodes.forEach(node -> System.out.println("Found node: " + node.getValue(
 
 * This example searches for all nodes in the tree with the value "Child Node 1" and prints them.
 
+## Example: Sorting Children
+
+You can set a comparator to sort the children of a node. For example, sorting nodes alphabetically:
+
+```java
+rootNode.setChildComparator(Comparator.comparing(BaseTreeNode::getValue));
+rootNode.sortChildren();
+```
+**Explanation**:
+
+* The children of `rootNode` are sorted alphabetically based on their values.
+
+## Example: Checking Relationships
+
+You can check relationships between nodes, such as whether a node is a child or sibling of another:
+
+```java
+
+boolean isChild = rootNode.isChild(childNode1);
+boolean hasParent = childNode1.hasParent();
+boolean isRoot = rootNode.isRoot();
+```
+**Explanation**:
+
+* `isChild` checks if `childNode1` is a child of `rootNode`.
+* `hasParent` checks if `childNode1` has a parent.
+* `isRoot` checks if `rootNode` is the root of the tree.
